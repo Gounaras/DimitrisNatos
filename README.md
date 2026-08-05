@@ -1,4 +1,4 @@
-# Hi, I'm Gounaras 👋
+# Hi, I'm Dimitris 👋
 
 Senior Software Engineer with several years of experience delivering production-ready applications. 
 Most of my daily work happens inside private enterprise repositories, focusing on scalable architecture and clean code.
